@@ -20,10 +20,11 @@ These AI-assisted portfolio labs use local or synthetic inputs. Each has a READM
 
 | Lab | What the demo shows |
 | --- | --- |
+| [DECOY Incident Lab](https://github.com/KALAISELVISENTHILKUMAR/decoy-incident-lab) | Replay a fictional decoy incident, verify the event journal, and turn the evidence into defensive next steps. |
+| [Build Provenance Policy Lab](https://github.com/KALAISELVISENTHILKUMAR/build-provenance-policy-lab) | Check synthetic build attestations for trusted producers, freshness, approvals, and key rotation. |
 | [GitOps Reconcile Lab](https://github.com/KALAISELVISENTHILKUMAR/gitops-reconcile-lab) | Step a healthy release through a canary rollout, roll back a failing release, and verify the audit trail. |
 | [SOC Case Replay](https://github.com/KALAISELVISENTHILKUMAR/soc-case-replay) | Correlate synthetic security events and reconstruct an incident from the evidence. |
 | [ELF Build Drift](https://github.com/KALAISELVISENTHILKUMAR/elf-build-drift) | Compare sections and symbols from two trusted local Linux builds. |
-| [Release Evidence Gate](https://github.com/KALAISELVISENTHILKUMAR/release-evidence-gate) | DevSecOps: check that release artifacts and their approval evidence match. |
 
 **Tools:** Python, FastAPI, REST APIs, SQL, Linux, Git, Ghidra, and GDB.
 
