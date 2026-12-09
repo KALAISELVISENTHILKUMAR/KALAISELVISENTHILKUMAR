@@ -11,7 +11,6 @@ I'm a third-year B.E. Computer Science and Engineering student specializing in C
 | Project | What to look at |
 | --- | --- |
 | [NEXAF](https://github.com/KALAISELVISENTHILKUMAR/NEXAF) | A Python/FastAPI backend that scores suspicious events and returns a severity, confidence, and security decision. |
-| Aegis Weaver | A Linux executable analyzer that uses static analysis to classify files. I used Ghidra and GDB to examine program structure and flow. |
 | [LeetCode solutions](https://github.com/KALAISELVISENTHILKUMAR/leetcode-solutions) | My accepted Python submissions, organized by problem number. |
 
 ## Labs to run
