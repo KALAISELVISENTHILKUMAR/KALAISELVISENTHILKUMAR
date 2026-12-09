@@ -1,8 +1,8 @@
 # Kalaiselvi S
 
-**Python backend development · Cybersecurity · Reverse engineering**
+**Python backend development · Cybersecurity · DevSecOps · Reverse engineering**
 
-I'm a third-year B.E. Computer Science and Engineering student specializing in Cybersecurity at Sri Shakthi Institute of Engineering and Technology in Coimbatore (expected 2028). I'm interested in software engineering and cybersecurity internships, especially Python backend development and defensive security.
+I'm a third-year B.E. Computer Science and Engineering student specializing in Cybersecurity at Sri Shakthi Institute of Engineering and Technology in Coimbatore (expected 2028). I'm interested in software engineering and cybersecurity internships, especially Python backend development and defensive security. I explore DevSecOps through release checks, safe rollouts, and audit evidence.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/kalaiselvi-s-8063b3331/)
 
@@ -23,7 +23,7 @@ These AI-assisted portfolio labs use local or synthetic inputs. Each has a READM
 | [GitOps Reconcile Lab](https://github.com/KALAISELVISENTHILKUMAR/gitops-reconcile-lab) | Step a healthy release through a canary rollout, roll back a failing release, and verify the audit trail. |
 | [SOC Case Replay](https://github.com/KALAISELVISENTHILKUMAR/soc-case-replay) | Correlate synthetic security events and reconstruct an incident from the evidence. |
 | [ELF Build Drift](https://github.com/KALAISELVISENTHILKUMAR/elf-build-drift) | Compare sections and symbols from two trusted local Linux builds. |
-| [Release Evidence Gate](https://github.com/KALAISELVISENTHILKUMAR/release-evidence-gate) | Check that release artifacts and their approval evidence match. |
+| [Release Evidence Gate](https://github.com/KALAISELVISENTHILKUMAR/release-evidence-gate) | DevSecOps: check that release artifacts and their approval evidence match. |
 
 **Tools:** Python, FastAPI, REST APIs, SQL, Linux, Git, Ghidra, and GDB.
 
