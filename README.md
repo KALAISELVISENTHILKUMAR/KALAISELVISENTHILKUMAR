@@ -1,30 +1,22 @@
 # Kalaiselvi S
 
-**Python backend development · Cybersecurity · DevSecOps · Reverse engineering**
+**Python backend · Defensive cybersecurity · DevSecOps**
 
-I'm a third-year B.E. Computer Science and Engineering student specializing in Cybersecurity at Sri Shakthi Institute of Engineering and Technology in Coimbatore (expected 2028). I'm interested in software engineering and cybersecurity internships, especially Python backend development and defensive security. I explore DevSecOps through release checks, safe rollouts, and audit evidence.
+Third-year B.E. Computer Science and Engineering (Cybersecurity), Sri Shakthi Institute of Engineering and Technology, Coimbatore · Class of 2028. Looking for software engineering and defensive security internships.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/kalaiselvi-s-8063b3331/)
+[LinkedIn](https://www.linkedin.com/in/kalaiselvi-s-8063b3331/) · [Accepted Python LeetCode solutions](https://github.com/KALAISELVISENTHILKUMAR/leetcode-solutions)
 
-## Selected work
+## Selected projects
 
-| Project | What to look at |
+| Project | What you can run and verify |
 | --- | --- |
-| [NEXAF](https://github.com/KALAISELVISENTHILKUMAR/NEXAF) | A Python/FastAPI backend that scores suspicious events and returns a severity, confidence, and security decision. |
-| [LeetCode solutions](https://github.com/KALAISELVISENTHILKUMAR/leetcode-solutions) | My accepted Python submissions, organized by problem number. |
+| [Build Provenance Policy Gate](https://github.com/KALAISELVISENTHILKUMAR/build-provenance-policy-lab) | Submit build artifacts to a live CI input stream. Watch the gate deny modified bytes or an attestation from a revoked key. |
+| [DECOY Incident Lab](https://github.com/KALAISELVISENTHILKUMAR/decoy-incident-lab) | Send real localhost HTTP requests, watch sanitized events arrive, and verify the integrity of the audit journal. |
+| [SOC Log Triage](https://github.com/KALAISELVISENTHILKUMAR/soc-log-triage) | Follow an authorized authentication log as new records arrive and generate a triage finding for analyst review. |
+| [SLO Incident Replay](https://github.com/KALAISELVISENTHILKUMAR/slo-incident-replay) | Feed request metrics over stdin and observe error-budget alerts fire and clear before the stream closes. |
 
-## Labs to run
+These AI-assisted projects are runnable local labs with tests and run instructions. They are not claims of production deployments.
 
-These AI-assisted portfolio labs use local or synthetic inputs. Each has a README with run instructions and tests.
-
-| Lab | What the demo shows |
-| --- | --- |
-| [DECOY Incident Lab](https://github.com/KALAISELVISENTHILKUMAR/decoy-incident-lab) | Replay a fictional decoy incident, verify the event journal, and turn the evidence into defensive next steps. |
-| [Build Provenance Policy Lab](https://github.com/KALAISELVISENTHILKUMAR/build-provenance-policy-lab) | Check synthetic build attestations for trusted producers, freshness, approvals, and key rotation. |
-| [GitOps Reconcile Lab](https://github.com/KALAISELVISENTHILKUMAR/gitops-reconcile-lab) | Step a healthy release through a canary rollout, roll back a failing release, and verify the audit trail. |
-| [SOC Case Replay](https://github.com/KALAISELVISENTHILKUMAR/soc-case-replay) | Correlate synthetic security events and reconstruct an incident from the evidence. |
-| [ELF Build Drift](https://github.com/KALAISELVISENTHILKUMAR/elf-build-drift) | Compare sections and symbols from two trusted local Linux builds. |
-
-**Tools:** Python, FastAPI, REST APIs, SQL, Linux, Git, Ghidra, and GDB.
+**Tools:** Python, FastAPI, REST APIs, SQL, Linux, Git, Ghidra, GDB.
 
 **Achievements:** AURA CTF, 2nd place (Mahendra Engineering College) · Annual Day 2026, 2nd rank holder.
