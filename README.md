@@ -1,81 +1,30 @@
-<h1 align="center">Hi 👋, I'm Kalaiselvi S</h1>
+# Kalaiselvi S
 
-<h3 align="center">
-🔐 Cybersecurity Learner | Network Security Enthusiast | Linux Explorer | Python Developer
-</h3>
+**Python backend development · Cybersecurity · Reverse engineering**
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=900&lines=Cybersecurity+Learner;Network+Security+Enthusiast;Linux+Explorer;Python+Developer;Ethical+Hacking+Student;Always+Learning+Always+Growing" alt="Typing SVG" />
-</p>
+I'm a third-year B.E. Computer Science and Engineering student specializing in Cybersecurity at Sri Shakthi Institute of Engineering and Technology in Coimbatore (expected 2028). I'm interested in software engineering and cybersecurity internships, especially Python backend development and defensive security.
 
----
+[Connect on LinkedIn](https://www.linkedin.com/in/kalaiselvi-s-8063b3331/)
 
-## 👩‍💻 About Me
+## Selected work
 
-🔐 Passionate Cybersecurity Learner
+| Project | What to look at |
+| --- | --- |
+| [NEXAF](https://github.com/KALAISELVISENTHILKUMAR/NEXAF) | A Python/FastAPI backend that scores suspicious events and returns a severity, confidence, and security decision. |
+| Aegis Weaver | A Linux executable analyzer that uses static analysis to classify files. I used Ghidra and GDB to examine program structure and flow. |
+| [LeetCode solutions](https://github.com/KALAISELVISENTHILKUMAR/leetcode-solutions) | My accepted Python submissions, organized by problem number. |
 
-🌐 Interested in Network Security, Ethical Hacking and Cloud Security
+## Labs to run
 
-🐍 Python Developer
+These AI-assisted portfolio labs use local or synthetic inputs. Each has a README with run instructions and tests.
 
-🐧 Linux Enthusiast
+| Lab | What the demo shows |
+| --- | --- |
+| [GitOps Reconcile Lab](https://github.com/KALAISELVISENTHILKUMAR/gitops-reconcile-lab) | Step a healthy release through a canary rollout, roll back a failing release, and verify the audit trail. |
+| [SOC Case Replay](https://github.com/KALAISELVISENTHILKUMAR/soc-case-replay) | Correlate synthetic security events and reconstruct an incident from the evidence. |
+| [ELF Build Drift](https://github.com/KALAISELVISENTHILKUMAR/elf-build-drift) | Compare sections and symbols from two trusted local Linux builds. |
+| [Release Evidence Gate](https://github.com/KALAISELVISENTHILKUMAR/release-evidence-gate) | Check that release artifacts and their approval evidence match. |
 
-🎓 B.Tech Information Technology Student
+**Tools:** Python, FastAPI, REST APIs, SQL, Linux, Git, Ghidra, and GDB.
 
-📚 Currently Learning
-
-- Network Security
-- Cloud Security
-- Ethical Hacking
-- Linux Administration
-- Python Automation
-- Cyber Forensics
-
-🎯 Career Goal
-
-To become a Cybersecurity Professional and contribute to building secure digital systems.
-
----
-
-## 🚀 Tech Stack
-
-### Programming
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### Cybersecurity
-
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white)
-
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-
-![Nmap](https://img.shields.io/badge/Nmap-005571?style=for-the-badge)
-
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge)
-
-### Operating Systems
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-
-### Database
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode)
-
----
-
-## 🛡️ Cybersecurity Motto
-
-```text
-Think Like An Attacker.
-Defend Like A Professional.
-Learn Like A Student.
+**Achievements:** AURA CTF, 2nd place (Mahendra Engineering College) · Annual Day 2026, 2nd rank holder.
