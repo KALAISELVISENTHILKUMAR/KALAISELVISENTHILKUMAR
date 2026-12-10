@@ -15,7 +15,7 @@ Third-year B.E. Computer Science and Engineering (Cybersecurity), Sri Shakthi In
 | [SOC Log Triage](https://github.com/KALAISELVISENTHILKUMAR/soc-log-triage) | Review authentication signals in the [live browser workbench](https://kalaiselvisenthilkumar.github.io/soc-log-triage/browser/), with no log upload. |
 | [GitOps Reconcile Lab](https://github.com/KALAISELVISENTHILKUMAR/gitops-reconcile-lab) | Drive a staged canary with a live local metrics stream, reject stale samples, and see synthetic promotion and rollback in [hosted CI](https://github.com/KALAISELVISENTHILKUMAR/gitops-reconcile-lab/actions/runs/48474895438). |
 
-**Try online:** [Release Integrity Verifier](https://kalaiselvisenthilkumar.github.io/release-integrity-manifest-verifier/) · [SBOM Release Diff](https://kalaiselvisenthilkumar.github.io/sbom-release-diff/) · [Backup Age Checker](https://kalaiselvisenthilkumar.github.io/backup-age-checker/)
+**Try online:** [SLO Incident Replay](https://kalaiselvisenthilkumar.github.io/slo-incident-replay/) · [CloudGuard Gate](https://kalaiselvisenthilkumar.github.io/cloudguard-gate/) · [Release Integrity Verifier](https://kalaiselvisenthilkumar.github.io/release-integrity-manifest-verifier/) · [SBOM Release Diff](https://kalaiselvisenthilkumar.github.io/sbom-release-diff/)
 
 These AI-assisted projects include tests and run instructions. Browser tools and hosted CI are linked where verified; the labs are not production deployments.
 
