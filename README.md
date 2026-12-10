@@ -15,7 +15,9 @@ Third-year B.E. Computer Science and Engineering (Cybersecurity), Sri Shakthi In
 | [SOC Log Triage](https://github.com/KALAISELVISENTHILKUMAR/soc-log-triage) | Follow an authorized authentication log as new records arrive and generate a triage finding for analyst review. |
 | [GitOps Reconcile Lab](https://github.com/KALAISELVISENTHILKUMAR/gitops-reconcile-lab) | Drive a staged canary with a live local metrics stream, reject stale samples, and see synthetic promotion and rollback in [hosted CI](https://github.com/KALAISELVISENTHILKUMAR/gitops-reconcile-lab/actions/runs/48474895438). |
 
-These AI-assisted projects are runnable local labs with tests and run instructions. They are not claims of production deployments.
+**Try online:** [Backup Age Checker](https://kalaiselvisenthilkumar.github.io/backup-age-checker/) checks a selected local file without uploading it.
+
+These AI-assisted projects include tests and run instructions. Browser tools and hosted CI are linked where verified; the labs are not production deployments.
 
 **Tools:** Python, FastAPI, REST APIs, SQL, Linux, Git, Ghidra, GDB.
 
