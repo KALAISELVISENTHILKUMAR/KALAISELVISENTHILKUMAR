@@ -10,7 +10,7 @@ Third-year B.E. Computer Science and Engineering (Cybersecurity), Sri Shakthi In
 
 | Project | What you can run and verify |
 | --- | --- |
-| [Build Provenance Policy Gate](https://github.com/KALAISELVISENTHILKUMAR/build-provenance-policy-lab) | Verifies artifact bytes against signed lab evidence. A [passing hosted CI run](https://github.com/KALAISELVISENTHILKUMAR/build-provenance-policy-lab/actions/runs/48275162656) shows the gate rejecting modified bytes before accepting rebuilt evidence. |
+| [Build Provenance Policy Gate](https://github.com/KALAISELVISENTHILKUMAR/build-provenance-policy-lab) | A [GitHub-signed sample](https://github.com/KALAISELVISENTHILKUMAR/build-provenance-policy-lab/actions/runs/48715931164) passes independent provenance verification; changed bytes are rejected. The [lab policy gate](https://github.com/KALAISELVISENTHILKUMAR/build-provenance-policy-lab/actions/runs/48275162656) separately tests release evidence. |
 | [DECOY Incident Lab](https://github.com/KALAISELVISENTHILKUMAR/decoy-incident-lab) | Send real localhost HTTP requests, watch sanitized events arrive, and verify the integrity of the audit journal. |
 | [SOC Log Triage](https://github.com/KALAISELVISENTHILKUMAR/soc-log-triage) | Review authentication signals in the [live browser workbench](https://kalaiselvisenthilkumar.github.io/soc-log-triage/browser/), with no log upload. |
 | [GitOps Reconcile Lab](https://github.com/KALAISELVISENTHILKUMAR/gitops-reconcile-lab) | Drive a staged canary with a live local metrics stream, reject stale samples, and see synthetic promotion and rollback in [hosted CI](https://github.com/KALAISELVISENTHILKUMAR/gitops-reconcile-lab/actions/runs/48474895438). |
